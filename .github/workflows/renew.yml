@@ -4,8 +4,7 @@ name: DigitalPlat-Auto-Renew
 # 并可通过 Telegram、PushPlus 推送。
 on:
   schedule:
-    # 每月 1 日 UTC 11:23，即北京时间 19:23
-    - cron: '23 11 1 * *'
+    - cron: '23 16 1 * *'
   workflow_dispatch:
     inputs:
       dry_run:
